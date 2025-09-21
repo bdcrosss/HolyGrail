@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holy Grail Layout</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+        }
+
+        header {
+            width: 90%;
+            height: 100px;
+            background-color: #2a9d8f;
+            border: 2px solid #264653;
+            padding: 15px;
+            margin: 25px auto;
+            border-radius: 6px;
+            color: white;
+        }
+
+        nav {
+            position: fixed;
+            width: 90%;
+            height: 50px;
+            background-color: #264653;
+            top: 150px;
+            left: 5%;
+            line-height: 15px;
+            border-radius: 4px;
+            color: white
+        }
+
+        article {
+            position: relative;
+            top: 10px;
+            width: 65%;
+            height: 180px;
+            background-color: #e9c46a;
+            border: 2px solid #b08968;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            padding: 10px;
+        }
+
+        aside {
+            position: absolute;
+            left: 65%;
+            top: 238px;
+            width: 30%;
+            height: 400px;
+            background-color: #f4a261;
+            border: 2px solid #ae682f;
+            border-radius: 6px;
+            padding: 10px;
+        }
+
+        footer {
+            position: fixed;
+            width: 100%;
+            height: 50px;
+            background-color: #264653;
+            color: white;
+            text-align: center;
+            line-height: 50px;
+        }
+
+        .articles {
+            position: relative;
+            top: 45px;
+            left: 30px;
+            width: 65%;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+            <p>
+            The header uses <strong>static positioning</strong> (the default positioning an element is at when none is specifically set).
+            Its placement is controlled by padding, border, and/or margins, which allow you to center it on the page. Because it’s static, properties like
+            top or left do not apply.
+            </p>
+    </header>
+
+    <nav>
+        <p>
+        The nav bar uses <strong>fixed positioning</strong>. This means it is locked to the viewport and does
+        not move when the user scrolls the page. The "top: 150px" and "left: 5%" values allow it to be moved 150 pixels from the top
+        of the screen, and 5% from the left, giving it its exact position.
+        </p>
+    </nav>
+
+    <div>
+        <div class="articles">
+            <article>
+                <p>
+                    This article uses <strong>relative positioning</strong>. Its normal position is where it would
+                    naturally appear, but the "top: 15px" property nudges it slightly downwards. Relative
+                    positioning lets the user adjust the elements placement without removing it from normal flow.
+                </p>
+            </article>
+            <article>
+                <p>This article is also relative. Again, the "top" property
+                    slightly shifts it while still keeping it in the document flow, meaning other elements will work
+                    as if this one were in its original place despite being shifted.</p>
+            </article>
+        </div>
+        <aside>
+            <p>The aside uses <strong>absolute positioning</strong>. It is taken out of the normal flow and
+                positioned relative to it's containing div. The "left: 65%" and
+                "top: 235px" values move it into the right-hand side of the document.
+            </p>
+        </aside>
+    </div>
+
+    <footer>
+        Brice Cross Copyright 2025
+    </footer>
+
+</body>
+
+</html>
